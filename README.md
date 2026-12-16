@@ -7,7 +7,7 @@
 
 <p align="center">Sofía registró cuatro solicitudes en ventanilla. Todavía le falta clasificar, responder y verificar al menos una de ellas. En Gestiona, el avance se calcula sobre el expediente más completo de la práctica.</p>
 
-<p align="center"><a href="galeria/README.md">12 imágenes</a> &nbsp; · &nbsp; <a href="arquitectura/README.md">7 diagramas</a> &nbsp; · &nbsp; <a href="decisiones.md">Decisiones técnicas</a> &nbsp; · &nbsp; <a href="validacion.md">Pruebas e investigación</a></p>
+<p align="center"><strong><a href="https://gestiona.cfmasoft.com/">Sitio oficial de Gestiona ↗</a></strong> &nbsp; · &nbsp; <a href="galeria/README.md">12 imágenes</a> &nbsp; · &nbsp; <a href="arquitectura/README.md">7 diagramas</a> &nbsp; · &nbsp; <a href="decisiones.md">Decisiones técnicas</a> &nbsp; · &nbsp; <a href="validacion.md">Pruebas e investigación</a></p>
 
 ![Panel de Sofía con cuatro solicitudes recibidas y una de cuatro evidencias verificadas en el mismo caso.](galeria/inicio.png)
 
